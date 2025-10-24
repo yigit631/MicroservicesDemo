@@ -1,0 +1,17 @@
+
+# Build results
+bin/
+obj/
+
+# OS / IDE
+.vs/
+*.user
+*.swp
+*.suo
+
+# Logs
+*.log
+
+# Rider / VSCode
+.idea/
+.vscode/
